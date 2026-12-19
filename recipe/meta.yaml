@@ -1,5 +1,5 @@
 {% set name = "launchdarkly-server-sdk" %}
-{% set version = "9.21.1" %}
+{% set version = "9.22.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 385d53fd1c3b7b87fd4ff5bf6015767784219ec98341bcb6341b16ab86f02676
+  sha256: aa0a94919506a62026c7bcd51824639d55d73a15489cf8cfff5f7526e1970942
 
 build:
   noarch: python
